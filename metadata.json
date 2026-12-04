@@ -1,0 +1,6 @@
+{
+  "name": "ECE 481: Microprocessor Interfacing & Lab Tutor",
+  "description": "Comprehensive learning platform, Z80 virtual hardware simulation laboratory, and interactive past-paper exam tutor with AI grading for ECE 481 Microprocessor Interfacing & Applications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
